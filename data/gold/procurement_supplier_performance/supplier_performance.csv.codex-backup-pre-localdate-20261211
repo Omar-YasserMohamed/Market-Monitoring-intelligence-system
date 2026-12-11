@@ -1,0 +1,620 @@
+supplier_id;supplier_name;city;inventory_item_id;po_status;total_ordered_qty;total_received_qty;total_ordered_cost;total_received_cost;average_expected_lead_days;purchase_order_line_count
+SUP008;Prime Ingredients;Alexandria;ING005;Received;9740;9740;1113385.69;1113385.69;4.03;36
+SUP001;Delta Food Supply;Mansoura;ING012;Pending;1067;0;91426.69;0.00;3.43;7
+SUP002;Nile Fresh;Cairo;ING020;Cancelled;676;0;75234.17;0.00;3.00;2
+SUP005;United Wholesale;Cairo;ING018;Cancelled;1075;0;159048.92;0.00;5.00;3
+SUP003;Green Farm;Dakahlia;ING012;Received;11294;11294;1351890.69;1351890.69;3.93;41
+SUP008;Prime Ingredients;Alexandria;ING013;Received;10348;10348;1238847.67;1238847.67;4.39;36
+SUP003;Green Farm;Dakahlia;ING004;Received;9199;9199;1343646.42;1343646.42;3.87;38
+SUP002;Nile Fresh;Cairo;ING012;Cancelled;1782;0;265285.10;0.00;3.60;5
+SUP001;Delta Food Supply;Mansoura;ING004;Pending;2122;0;256229.19;0.00;3.80;5
+SUP002;Nile Fresh;Cairo;ING004;Cancelled;484;0;60241.72;0.00;4.00;2
+SUP005;United Wholesale;Cairo;ING013;Partially Received;486;214;101050.06;42856.71;3.75;4
+SUP008;Prime Ingredients;Alexandria;ING014;Pending;5931;0;835479.01;0.00;3.47;17
+SUP003;Green Farm;Dakahlia;ING012;Cancelled;29;0;1721.73;0.00;5.00;1
+SUP005;United Wholesale;Cairo;ING005;Partially Received;473;177;23264.60;9645.71;4.33;3
+SUP002;Nile Fresh;Cairo;ING020;Received;7767;7767;1054574.68;1054574.68;4.58;33
+SUP006;Fresh Valley;Tanta;ING019;Partially Received;1582;964;177519.32;114201.92;6.40;5
+SUP007;Golden Dairy;Giza;ING007;Partially Received;2296;1134;372910.88;183490.33;4.10;10
+SUP003;Green Farm;Dakahlia;ING020;Cancelled;612;0;49056.42;0.00;2.50;2
+SUP003;Green Farm;Dakahlia;ING004;Cancelled;942;0;182335.28;0.00;2.00;3
+SUP003;Green Farm;Dakahlia;ING005;Pending;2211;0;350093.57;0.00;3.78;9
+SUP001;Delta Food Supply;Mansoura;ING003;Received;8940;8940;1242951.29;1242951.29;3.53;38
+SUP007;Golden Dairy;Giza;ING015;Partially Received;1587;592;97682.95;32189.62;3.33;6
+SUP004;PackPro Egypt;Alexandria;ING019;Cancelled;674;0;62579.77;0.00;4.00;4
+SUP002;Nile Fresh;Cairo;ING019;Received;10874;10874;1489761.02;1489761.02;4.59;37
+SUP005;United Wholesale;Cairo;ING019;Pending;1829;0;300790.94;0.00;4.43;7
+SUP004;PackPro Egypt;Alexandria;ING019;Received;7574;7574;1107539.90;1107539.90;4.52;27
+SUP002;Nile Fresh;Cairo;ING013;Pending;2677;0;477395.84;0.00;4.00;11
+SUP001;Delta Food Supply;Mansoura;ING003;Cancelled;898;0;170028.14;0.00;3.25;4
+SUP006;Fresh Valley;Tanta;ING009;Received;7119;7119;1036886.97;1036886.97;3.57;28
+SUP005;United Wholesale;Cairo;ING018;Received;10196;10196;1065754.54;1065754.54;3.86;36
+SUP002;Nile Fresh;Cairo;ING012;Received;8712;8712;1145335.28;1145335.28;4.35;34
+SUP008;Prime Ingredients;Alexandria;ING013;Cancelled;1378;0;195735.43;0.00;4.80;5
+SUP008;Prime Ingredients;Alexandria;ING006;Pending;2370;0;283908.37;0.00;4.00;9
+SUP003;Green Farm;Dakahlia;ING014;Partially Received;789;327;117700.76;51481.19;4.67;6
+SUP003;Green Farm;Dakahlia;ING019;Cancelled;660;0;45648.41;0.00;2.00;2
+SUP007;Golden Dairy;Giza;ING005;Cancelled;444;0;29685.84;0.00;5.00;1
+SUP001;Delta Food Supply;Mansoura;ING020;Pending;949;0;148433.61;0.00;4.67;3
+SUP002;Nile Fresh;Cairo;ING006;Partially Received;356;164;48818.83;21855.27;4.67;3
+SUP003;Green Farm;Dakahlia;ING020;Received;11217;11217;1333286.09;1333286.09;4.45;40
+SUP006;Fresh Valley;Tanta;ING012;Partially Received;666;439;139862.72;92207.04;6.50;2
+SUP006;Fresh Valley;Tanta;ING017;Cancelled;210;0;34437.60;0.00;3.50;2
+SUP006;Fresh Valley;Tanta;ING002;Pending;530;0;50258.36;0.00;2.33;3
+SUP005;United Wholesale;Cairo;ING003;Pending;1103;0;98420.97;0.00;3.80;5
+SUP006;Fresh Valley;Tanta;ING010;Pending;434;0;16882.34;0.00;5.00;3
+SUP007;Golden Dairy;Giza;ING005;Pending;593;0;39980.40;0.00;4.20;5
+SUP005;United Wholesale;Cairo;ING020;Pending;1170;0;174790.23;0.00;4.50;4
+SUP001;Delta Food Supply;Mansoura;ING018;Received;7945;7945;1052450.32;1052450.32;4.26;35
+SUP007;Golden Dairy;Giza;ING013;Pending;1292;0;158479.46;0.00;4.50;4
+SUP005;United Wholesale;Cairo;ING012;Pending;735;0;71677.86;0.00;2.75;4
+SUP001;Delta Food Supply;Mansoura;ING005;Partially Received;1672;916;218450.20;124616.53;4.71;7
+SUP004;PackPro Egypt;Alexandria;ING011;Received;7490;7490;773774.44;773774.44;5.11;27
+SUP005;United Wholesale;Cairo;ING011;Received;5436;5436;743541.84;743541.84;4.12;26
+SUP004;PackPro Egypt;Alexandria;ING012;Pending;591;0;134946.3;0.0;2.50;2
+SUP001;Delta Food Supply;Mansoura;ING014;Partially Received;1860;965;294114.79;138124.71;5.75;8
+SUP006;Fresh Valley;Tanta;ING010;Cancelled;1035;0;54045.48;0.00;5.00;3
+SUP004;PackPro Egypt;Alexandria;ING003;Cancelled;1729;0;223150.48;0.00;5.20;10
+SUP004;PackPro Egypt;Alexandria;ING004;Received;10192;10192;1503188.15;1503188.15;4.08;36
+SUP007;Golden Dairy;Giza;ING004;Received;10216;10216;1246639.00;1246639.00;4.53;38
+SUP004;PackPro Egypt;Alexandria;ING020;Cancelled;188;0;45176.4;0.0;2.00;1
+SUP004;PackPro Egypt;Alexandria;ING011;Cancelled;1117;0;170067.20;0.00;3.60;5
+SUP006;Fresh Valley;Tanta;ING017;Pending;1314;0;201506.61;0.00;4.57;7
+SUP001;Delta Food Supply;Mansoura;ING019;Pending;2417;0;423690.87;0.00;4.78;9
+SUP006;Fresh Valley;Tanta;ING001;Cancelled;908;0;118589.34;0.00;3.33;3
+SUP007;Golden Dairy;Giza;ING012;Received;7630;7630;831636.04;831636.04;3.97;29
+SUP005;United Wholesale;Cairo;ING002;Received;8241;8241;1179997.79;1179997.79;4.14;35
+SUP001;Delta Food Supply;Mansoura;ING011;Received;9871;9871;1411652.16;1411652.16;3.71;35
+SUP007;Golden Dairy;Giza;ING013;Cancelled;1180;0;194206.55;0.00;2.67;3
+SUP005;United Wholesale;Cairo;ING003;Cancelled;271;0;31432.15;0.00;2.50;2
+SUP004;PackPro Egypt;Alexandria;ING013;Partially Received;970;555;85218.71;48688.82;3.67;3
+SUP004;PackPro Egypt;Alexandria;ING020;Pending;1266;0;196943.07;0.00;3.20;5
+SUP006;Fresh Valley;Tanta;ING020;Partially Received;1071;583;142494.93;75507.60;3.75;4
+SUP006;Fresh Valley;Tanta;ING003;Partially Received;365;202;61338.25;33946.10;6.00;1
+SUP003;Green Farm;Dakahlia;ING012;Pending;2213;0;310275.68;0.00;3.67;9
+SUP002;Nile Fresh;Cairo;ING015;Partially Received;1057;639;82389.42;49995.30;2.25;4
+SUP002;Nile Fresh;Cairo;ING004;Received;5434;5434;616587.85;616587.85;4.17;23
+SUP002;Nile Fresh;Cairo;ING005;Pending;1822;0;188835.91;0.00;4.33;6
+SUP008;Prime Ingredients;Alexandria;ING008;Partially Received;430;273;45081.33;28343.54;3.50;2
+SUP007;Golden Dairy;Giza;ING006;Partially Received;1384;787;156695.89;87754.77;3.86;7
+SUP007;Golden Dairy;Giza;ING019;Received;7822;7822;909047.56;909047.56;4.38;32
+SUP003;Green Farm;Dakahlia;ING020;Pending;367;0;50017.28;0.00;5.33;3
+SUP005;United Wholesale;Cairo;ING017;Received;8262;8262;1176226.82;1176226.82;3.90;31
+SUP002;Nile Fresh;Cairo;ING011;Received;10580;10580;1397305.73;1397305.73;4.00;39
+SUP008;Prime Ingredients;Alexandria;ING014;Cancelled;308;0;56660.52;0.00;5.00;2
+SUP003;Green Farm;Dakahlia;ING005;Cancelled;1254;0;203968.38;0.00;4.00;3
+SUP005;United Wholesale;Cairo;ING009;Received;9676;9676;1380968.25;1380968.25;3.89;38
+SUP002;Nile Fresh;Cairo;ING019;Pending;1526;0;188461.38;0.00;4.33;9
+SUP008;Prime Ingredients;Alexandria;ING012;Received;6951;6951;823433.84;823433.84;4.19;27
+SUP002;Nile Fresh;Cairo;ING020;Pending;2962;0;416018.55;0.00;4.00;13
+SUP007;Golden Dairy;Giza;ING016;Partially Received;1216;547;84219.93;52137.09;5.00;6
+SUP001;Delta Food Supply;Mansoura;ING005;Pending;1941;0;284267.43;0.00;4.88;8
+SUP007;Golden Dairy;Giza;ING012;Cancelled;613;0;88962.26;0.00;6.50;2
+SUP001;Delta Food Supply;Mansoura;ING012;Received;9163;9163;1189874.39;1189874.39;3.61;36
+SUP008;Prime Ingredients;Alexandria;ING005;Pending;804;0;89516.05;0.00;4.40;5
+SUP001;Delta Food Supply;Mansoura;ING020;Cancelled;1885;0;220465.34;0.00;4.00;5
+SUP006;Fresh Valley;Tanta;ING018;Partially Received;1633;776;243541.88;122121.40;2.67;6
+SUP006;Fresh Valley;Tanta;ING016;Received;11443;11443;1432150.86;1432150.86;4.03;40
+SUP002;Nile Fresh;Cairo;ING005;Cancelled;566;0;101293.58;0.00;4.50;2
+SUP002;Nile Fresh;Cairo;ING005;Partially Received;2341;1043;167879.69;58983.69;3.50;8
+SUP001;Delta Food Supply;Mansoura;ING002;Received;7257;7257;821204.45;821204.45;3.37;30
+SUP003;Green Farm;Dakahlia;ING015;Partially Received;1232;671;112983.03;68482.89;4.17;6
+SUP006;Fresh Valley;Tanta;ING009;Pending;918;0;145037.30;0.00;5.00;4
+SUP004;PackPro Egypt;Alexandria;ING015;Partially Received;955;538;104994.69;65180.65;3.00;4
+SUP003;Green Farm;Dakahlia;ING011;Cancelled;402;0;50656.02;0.00;4.00;1
+SUP006;Fresh Valley;Tanta;ING013;Partially Received;1468;670;195135.06;86051.97;4.40;5
+SUP006;Fresh Valley;Tanta;ING018;Cancelled;524;0;98026.21;0.00;6.00;2
+SUP002;Nile Fresh;Cairo;ING014;Pending;3197;0;389537.67;0.00;4.67;12
+SUP007;Golden Dairy;Giza;ING006;Cancelled;1081;0;142784.25;0.00;4.75;4
+SUP003;Green Farm;Dakahlia;ING003;Received;7186;7186;919775.92;919775.92;3.69;29
+SUP004;PackPro Egypt;Alexandria;ING018;Received;7707;7707;764743.25;764743.25;4.37;30
+SUP005;United Wholesale;Cairo;ING011;Pending;1617;0;243847.69;0.00;4.67;6
+SUP008;Prime Ingredients;Alexandria;ING006;Received;5536;5536;587536.81;587536.81;4.42;24
+SUP006;Fresh Valley;Tanta;ING001;Received;10325;10325;1172730.44;1172730.44;4.03;38
+SUP004;PackPro Egypt;Alexandria;ING003;Received;7887;7887;956440.52;956440.52;4.28;32
+SUP007;Golden Dairy;Giza;ING001;Partially Received;647;312;107214.80;51611.13;3.00;3
+SUP004;PackPro Egypt;Alexandria;ING004;Cancelled;942;0;91108.57;0.00;5.75;4
+SUP001;Delta Food Supply;Mansoura;ING013;Partially Received;1041;473;121169.75;51527.96;4.33;6
+SUP004;PackPro Egypt;Alexandria;ING020;Received;8174;8174;1026029.30;1026029.30;3.79;34
+SUP001;Delta Food Supply;Mansoura;ING018;Cancelled;175;0;25845.75;0.00;5.00;1
+SUP001;Delta Food Supply;Mansoura;ING017;Received;8661;8661;1235222.08;1235222.08;4.20;30
+SUP006;Fresh Valley;Tanta;ING002;Received;9237;9237;1276859.81;1276859.81;4.24;38
+SUP001;Delta Food Supply;Mansoura;ING006;Partially Received;2061;983;264396.58;127765.51;4.14;7
+SUP007;Golden Dairy;Giza;ING005;Received;7765;7765;1120799.74;1120799.74;3.74;31
+SUP007;Golden Dairy;Giza;ING014;Pending;2585;0;306419.57;0.00;3.36;11
+SUP005;United Wholesale;Cairo;ING004;Pending;2597;0;273235.51;0.00;3.80;10
+SUP004;PackPro Egypt;Alexandria;ING013;Pending;793;0;79834.10;0.00;2.33;3
+SUP008;Prime Ingredients;Alexandria;ING020;Cancelled;880;0;166268.03;0.00;3.33;3
+SUP005;United Wholesale;Cairo;ING012;Received;11654;11654;1729270.61;1729270.61;3.73;45
+SUP006;Fresh Valley;Tanta;ING002;Cancelled;452;0;95340.36;0.00;4.00;1
+SUP004;PackPro Egypt;Alexandria;ING010;Cancelled;626;0;57442.24;0.00;6.50;2
+SUP004;PackPro Egypt;Alexandria;ING014;Partially Received;1169;511;65786.49;30716.97;3.60;5
+SUP005;United Wholesale;Cairo;ING001;Received;7402;7402;1085366.01;1085366.01;3.91;33
+SUP003;Green Farm;Dakahlia;ING019;Received;8189;8189;925736.09;925736.09;4.09;33
+SUP002;Nile Fresh;Cairo;ING004;Pending;2282;0;324467.51;0.00;2.63;8
+SUP002;Nile Fresh;Cairo;ING005;Received;10620;10620;1532486.35;1532486.35;3.78;40
+SUP006;Fresh Valley;Tanta;ING017;Received;10508;10508;1341208.60;1341208.60;3.90;41
+SUP008;Prime Ingredients;Alexandria;ING007;Partially Received;1136;612;193275.12;107831.99;5.40;5
+SUP003;Green Farm;Dakahlia;ING013;Pending;2288;0;302568.26;0.00;3.86;7
+SUP006;Fresh Valley;Tanta;ING011;Pending;1172;0;151455.59;0.00;4.20;5
+SUP007;Golden Dairy;Giza;ING011;Received;10069;10069;1506796.83;1506796.83;3.63;38
+SUP001;Delta Food Supply;Mansoura;ING013;Cancelled;492;0;86248.20;0.00;3.00;2
+SUP005;United Wholesale;Cairo;ING017;Cancelled;670;0;57775.97;0.00;1.00;2
+SUP001;Delta Food Supply;Mansoura;ING011;Pending;1836;0;245571.75;0.00;4.50;10
+SUP005;United Wholesale;Cairo;ING012;Partially Received;643;320;97986.15;51360.19;4.00;3
+SUP006;Fresh Valley;Tanta;ING007;Received;7880;7880;1067997.80;1067997.80;3.50;32
+SUP005;United Wholesale;Cairo;ING008;Received;8891;8891;1195712.70;1195712.70;4.34;38
+SUP001;Delta Food Supply;Mansoura;ING005;Cancelled;383;0;83824.56;0.00;3.50;2
+SUP004;PackPro Egypt;Alexandria;ING017;Received;6660;6660;999859.05;999859.05;3.22;27
+SUP001;Delta Food Supply;Mansoura;ING013;Received;10507;10507;1058487.95;1058487.95;4.38;42
+SUP008;Prime Ingredients;Alexandria;ING012;Pending;1805;0;287505.93;0.00;3.20;5
+SUP002;Nile Fresh;Cairo;ING016;Partially Received;1590;879;233739.26;143674.00;1.20;5
+SUP006;Fresh Valley;Tanta;ING015;Received;7801;7801;1119612.30;1119612.30;3.64;33
+SUP008;Prime Ingredients;Alexandria;ING009;Partially Received;743;430;111173.27;71060.00;3.50;4
+SUP003;Green Farm;Dakahlia;ING016;Partially Received;1467;612;214154.13;92509.35;3.50;4
+SUP007;Golden Dairy;Giza;ING018;Received;9334;9334;1367851.74;1367851.74;4.26;38
+SUP008;Prime Ingredients;Alexandria;ING002;Partially Received;867;264;47500.60;14652.60;2.50;2
+SUP002;Nile Fresh;Cairo;ING010;Cancelled;910;0;184053.62;0.00;4.00;3
+SUP002;Nile Fresh;Cairo;ING011;Pending;1215;0;120671.98;0.00;5.60;5
+SUP006;Fresh Valley;Tanta;ING008;Pending;1045;0;114690.10;0.00;4.75;4
+SUP005;United Wholesale;Cairo;ING016;Received;9753;9753;1237260.90;1237260.90;4.33;36
+SUP002;Nile Fresh;Cairo;ING008;Partially Received;1914;1246;327158.54;215479.49;4.40;5
+SUP008;Prime Ingredients;Alexandria;ING007;Cancelled;51;0;2577.54;0.00;6.00;1
+SUP001;Delta Food Supply;Mansoura;ING007;Partially Received;2286;1198;177073.23;89360.49;4.44;9
+SUP006;Fresh Valley;Tanta;ING020;Pending;1117;0;173269.41;0.00;4.67;6
+SUP007;Golden Dairy;Giza;ING003;Received;6864;6864;966230.53;966230.53;4.27;22
+SUP006;Fresh Valley;Tanta;ING009;Partially Received;449;232;38074.69;13981.28;4.00;2
+SUP002;Nile Fresh;Cairo;ING009;Received;6264;6264;825373.83;825373.83;4.38;24
+SUP003;Green Farm;Dakahlia;ING001;Partially Received;588;267;84938.53;38714.60;4.00;4
+SUP001;Delta Food Supply;Mansoura;ING014;Pending;3136;0;402641.39;0.00;4.90;10
+SUP005;United Wholesale;Cairo;ING005;Pending;2230;0;254990.58;0.00;3.57;7
+SUP002;Nile Fresh;Cairo;ING014;Received;8864;8864;1248288.45;1248288.45;3.61;28
+SUP008;Prime Ingredients;Alexandria;ING007;Received;8909;8909;1092642.61;1092642.61;4.11;35
+SUP005;United Wholesale;Cairo;ING015;Partially Received;1159;632;86831.02;51819.41;2.67;3
+SUP008;Prime Ingredients;Alexandria;ING008;Pending;1078;0;151887.69;0.00;3.67;3
+SUP003;Green Farm;Dakahlia;ING006;Cancelled;1058;0;120801.08;0.00;4.75;4
+SUP002;Nile Fresh;Cairo;ING002;Cancelled;43;0;8596.13;0.00;6.00;1
+SUP008;Prime Ingredients;Alexandria;ING017;Partially Received;724;318;61564.73;29006.90;4.00;3
+SUP003;Green Farm;Dakahlia;ING002;Received;7994;7994;1069582.12;1069582.12;3.00;31
+SUP004;PackPro Egypt;Alexandria;ING013;Cancelled;388;0;71340.39;0.00;3.33;3
+SUP001;Delta Food Supply;Mansoura;ING001;Received;11356;11356;1469475.10;1469475.10;4.05;43
+SUP004;PackPro Egypt;Alexandria;ING016;Partially Received;976;425;133398.52;60657.22;4.00;5
+SUP001;Delta Food Supply;Mansoura;ING009;Received;10016;10016;1146988.03;1146988.03;4.11;38
+SUP007;Golden Dairy;Giza;ING015;Cancelled;1311;0;149278.65;0.00;4.33;3
+SUP008;Prime Ingredients;Alexandria;ING019;Cancelled;1450;0;114664.05;0.00;4.60;5
+SUP007;Golden Dairy;Giza;ING007;Cancelled;178;0;42095.22;0.00;4.00;1
+SUP008;Prime Ingredients;Alexandria;ING014;Partially Received;1478;797;168567.00;104520.22;4.20;5
+SUP007;Golden Dairy;Giza;ING010;Partially Received;705;375;110380.59;50942.46;3.00;4
+SUP005;United Wholesale;Cairo;ING005;Cancelled;619;0;137547.35;0.00;2.00;2
+SUP006;Fresh Valley;Tanta;ING012;Cancelled;455;0;28184.03;0.00;4.67;3
+SUP006;Fresh Valley;Tanta;ING003;Cancelled;68;0;6022.08;0.00;3.00;1
+SUP005;United Wholesale;Cairo;ING013;Received;8221;8221;1155235.13;1155235.13;4.21;29
+SUP002;Nile Fresh;Cairo;ING006;Received;8444;8444;1039166.11;1039166.11;3.72;32
+SUP007;Golden Dairy;Giza;ING015;Pending;1247;0;232739.45;0.00;3.14;7
+SUP007;Golden Dairy;Giza;ING002;Partially Received;1245;747;127963.77;86962.26;5.17;6
+SUP003;Green Farm;Dakahlia;ING018;Received;8212;8212;1101990.87;1101990.87;3.38;32
+SUP001;Delta Food Supply;Mansoura;ING016;Received;14793;14793;2053383.45;2053383.45;4.11;53
+SUP006;Fresh Valley;Tanta;ING020;Received;11698;11698;1587716.64;1587716.64;4.07;41
+SUP006;Fresh Valley;Tanta;ING019;Cancelled;944;0;122487.40;0.00;5.33;3
+SUP002;Nile Fresh;Cairo;ING013;Partially Received;2431;1245;341742.29;188187.46;3.25;8
+SUP002;Nile Fresh;Cairo;ING007;Pending;1394;0;149094.10;0.00;3.50;6
+SUP003;Green Farm;Dakahlia;ING009;Received;7432;7432;1143367.77;1143367.77;4.14;29
+SUP002;Nile Fresh;Cairo;ING018;Cancelled;768;0;55768.06;0.00;3.00;4
+SUP006;Fresh Valley;Tanta;ING014;Partially Received;190;111;43733.70;25097.51;5.50;2
+SUP003;Green Farm;Dakahlia;ING014;Pending;2183;0;396666.94;0.00;4.00;8
+SUP006;Fresh Valley;Tanta;ING012;Pending;2846;0;389661.58;0.00;3.33;9
+SUP008;Prime Ingredients;Alexandria;ING015;Pending;935;0;119401.09;0.00;3.25;4
+SUP008;Prime Ingredients;Alexandria;ING004;Cancelled;636;0;62928.72;0.00;6.00;2
+SUP001;Delta Food Supply;Mansoura;ING006;Pending;1855;0;175047.32;0.00;5.00;6
+SUP007;Golden Dairy;Giza;ING017;Partially Received;1282;752;157626.22;93501.56;4.40;5
+SUP008;Prime Ingredients;Alexandria;ING020;Received;9194;9194;1153394.15;1153394.15;4.15;34
+SUP005;United Wholesale;Cairo;ING014;Pending;2623;0;389067.95;0.00;3.90;10
+SUP004;PackPro Egypt;Alexandria;ING014;Pending;1679;0;194334.22;0.00;4.00;4
+SUP001;Delta Food Supply;Mansoura;ING020;Partially Received;2005;1164;241830.68;132064.17;3.83;6
+SUP004;PackPro Egypt;Alexandria;ING009;Received;8084;8084;1067674.47;1067674.47;4.53;34
+SUP004;PackPro Egypt;Alexandria;ING002;Received;5092;5092;583587.06;583587.06;3.81;21
+SUP004;PackPro Egypt;Alexandria;ING005;Cancelled;603;0;105388.93;0.00;1.00;2
+SUP001;Delta Food Supply;Mansoura;ING016;Partially Received;358;160;66742.64;28770.52;2.00;2
+SUP008;Prime Ingredients;Alexandria;ING014;Received;8404;8404;1148320.41;1148320.41;4.35;34
+SUP005;United Wholesale;Cairo;ING007;Partially Received;993;450;170237.26;76790.43;4.50;4
+SUP002;Nile Fresh;Cairo;ING011;Cancelled;941;0;171384.21;0.00;4.43;7
+SUP003;Green Farm;Dakahlia;ING014;Cancelled;47;0;2243.31;0.00;7.00;1
+SUP008;Prime Ingredients;Alexandria;ING013;Pending;1527;0;239535.24;0.00;5.50;4
+SUP004;PackPro Egypt;Alexandria;ING016;Received;8209;8209;1129966.05;1129966.05;3.66;29
+SUP003;Green Farm;Dakahlia;ING017;Partially Received;1034;525;161125.36;92336.90;2.33;3
+SUP008;Prime Ingredients;Alexandria;ING001;Partially Received;1510;1023;144271.69;90173.06;3.20;5
+SUP005;United Wholesale;Cairo;ING020;Partially Received;2078;833;269519.78;95257.62;4.14;7
+SUP002;Nile Fresh;Cairo;ING007;Partially Received;473;314;74071.8;49172.4;5.00;1
+SUP006;Fresh Valley;Tanta;ING007;Pending;1196;0;151869.18;0.00;4.50;4
+SUP001;Delta Food Supply;Mansoura;ING020;Received;9858;9858;1281297.04;1281297.04;4.14;35
+SUP007;Golden Dairy;Giza;ING020;Cancelled;783;0;130064.08;0.00;3.67;3
+SUP005;United Wholesale;Cairo;ING019;Cancelled;835;0;107683.67;0.00;4.00;5
+SUP004;PackPro Egypt;Alexandria;ING009;Pending;674;0;60914.76;0.00;4.00;4
+SUP006;Fresh Valley;Tanta;ING008;Received;8473;8473;1170864.12;1170864.12;4.21;34
+SUP005;United Wholesale;Cairo;ING007;Received;10768;10768;1575779.54;1575779.54;4.10;40
+SUP002;Nile Fresh;Cairo;ING012;Pending;2172;0;233635.64;0.00;3.75;8
+SUP005;United Wholesale;Cairo;ING014;Partially Received;961;389;71751.44;32852.24;2.80;5
+SUP007;Golden Dairy;Giza;ING001;Pending;1311;0;231307.20;0.00;5.00;4
+SUP006;Fresh Valley;Tanta;ING013;Pending;1211;0;142434.23;0.00;5.20;5
+SUP001;Delta Food Supply;Mansoura;ING013;Pending;614;0;82226.80;0.00;5.00;3
+SUP008;Prime Ingredients;Alexandria;ING007;Pending;2201;0;291107.31;0.00;3.88;8
+SUP007;Golden Dairy;Giza;ING016;Pending;1610;0;146879.24;0.00;4.14;7
+SUP008;Prime Ingredients;Alexandria;ING016;Partially Received;672;265;55313.94;29081.83;5.00;2
+SUP002;Nile Fresh;Cairo;ING013;Received;7266;7266;772299.89;772299.89;3.93;29
+SUP008;Prime Ingredients;Alexandria;ING012;Cancelled;1123;0;190192.73;0.00;3.60;5
+SUP003;Green Farm;Dakahlia;ING001;Received;8151;8151;1080172.46;1080172.46;4.06;32
+SUP003;Green Farm;Dakahlia;ING007;Cancelled;760;0;99115.90;0.00;1.67;3
+SUP007;Golden Dairy;Giza;ING017;Received;11959;11959;1564035.00;1564035.00;4.03;39
+SUP003;Green Farm;Dakahlia;ING002;Partially Received;702;333;66037.32;20526.29;3.67;3
+SUP007;Golden Dairy;Giza;ING002;Received;12047;12047;1422412.29;1422412.29;4.27;41
+SUP001;Delta Food Supply;Mansoura;ING004;Cancelled;992;0;111886.92;0.00;3.67;3
+SUP006;Fresh Valley;Tanta;ING004;Cancelled;215;0;13104.25;0.00;7.00;1
+SUP001;Delta Food Supply;Mansoura;ING008;Partially Received;1778;1092;203946.99;117361.63;4.50;6
+SUP001;Delta Food Supply;Mansoura;ING014;Received;9656;9656;1013083.48;1013083.48;3.83;35
+SUP006;Fresh Valley;Tanta;ING008;Partially Received;588;188;85198.38;28312.54;5.33;3
+SUP003;Green Farm;Dakahlia;ING016;Pending;864;0;120663.87;0.00;3.86;7
+SUP005;United Wholesale;Cairo;ING006;Pending;665;0;141444.57;0.00;5.50;4
+SUP002;Nile Fresh;Cairo;ING008;Received;6796;6796;961879.17;961879.17;3.93;30
+SUP002;Nile Fresh;Cairo;ING003;Cancelled;526;0;44025.50;0.00;3.50;2
+SUP006;Fresh Valley;Tanta;ING014;Received;11082;11082;1577043.16;1577043.16;4.09;46
+SUP002;Nile Fresh;Cairo;ING007;Received;6877;6877;811393.63;811393.63;4.00;30
+SUP006;Fresh Valley;Tanta;ING011;Cancelled;781;0;116078.57;0.00;4.33;3
+SUP005;United Wholesale;Cairo;ING020;Received;12654;12654;1544692.80;1544692.80;4.02;49
+SUP003;Green Farm;Dakahlia;ING017;Received;6015;6015;925253.15;925253.15;3.86;22
+SUP002;Nile Fresh;Cairo;ING020;Partially Received;2810;1343;364397.09;186668.62;4.60;10
+SUP004;PackPro Egypt;Alexandria;ING017;Partially Received;1080;564;169407.08;90407.78;2.14;7
+SUP003;Green Farm;Dakahlia;ING009;Pending;2013;0;219857.10;0.00;3.00;8
+SUP006;Fresh Valley;Tanta;ING015;Partially Received;1010;288;217495.52;60395.42;3.33;3
+SUP002;Nile Fresh;Cairo;ING006;Pending;1747;0;156840.17;0.00;4.50;8
+SUP008;Prime Ingredients;Alexandria;ING009;Received;8326;8326;1020546.26;1020546.26;4.12;34
+SUP007;Golden Dairy;Giza;ING008;Cancelled;452;0;97496.4;0.0;7.00;1
+SUP001;Delta Food Supply;Mansoura;ING008;Received;8588;8588;1180340.44;1180340.44;4.11;37
+SUP003;Green Farm;Dakahlia;ING015;Pending;659;0;85320.02;0.00;3.50;4
+SUP008;Prime Ingredients;Alexandria;ING015;Partially Received;1658;955;289127.35;169541.96;3.67;6
+SUP004;PackPro Egypt;Alexandria;ING006;Cancelled;2026;0;283295.29;0.00;5.14;7
+SUP008;Prime Ingredients;Alexandria;ING011;Cancelled;615;0;56425.98;0.00;7.00;2
+SUP005;United Wholesale;Cairo;ING013;Pending;1511;0;188042.28;0.00;4.50;4
+SUP001;Delta Food Supply;Mansoura;ING011;Cancelled;834;0;161207.37;0.00;4.00;2
+SUP002;Nile Fresh;Cairo;ING019;Cancelled;570;0;90185.15;0.00;4.50;2
+SUP004;PackPro Egypt;Alexandria;ING001;Partially Received;87;25;15330.27;4405.25;2.00;1
+SUP001;Delta Food Supply;Mansoura;ING015;Partially Received;2487;1198;361390.18;186827.82;3.33;9
+SUP007;Golden Dairy;Giza;ING003;Partially Received;380;182;43210.04;20985.90;4.50;2
+SUP002;Nile Fresh;Cairo;ING014;Partially Received;133;65;13264.61;6817.25;6.50;2
+SUP005;United Wholesale;Cairo;ING010;Cancelled;132;0;30212.16;0.00;7.00;1
+SUP007;Golden Dairy;Giza;ING018;Partially Received;1736;637;212610.49;71917.21;4.86;7
+SUP008;Prime Ingredients;Alexandria;ING020;Pending;619;0;90730.36;0.00;4.00;3
+SUP008;Prime Ingredients;Alexandria;ING005;Cancelled;394;0;49734.62;0.00;7.00;1
+SUP007;Golden Dairy;Giza;ING014;Cancelled;521;0;123725.21;0.00;2.67;3
+SUP001;Delta Food Supply;Mansoura;ING007;Pending;3264;0;387908.47;0.00;4.07;14
+SUP008;Prime Ingredients;Alexandria;ING015;Received;12744;12744;1633893.06;1633893.06;4.02;46
+SUP005;United Wholesale;Cairo;ING008;Partially Received;1227;514;96969.80;41801.14;3.20;5
+SUP005;United Wholesale;Cairo;ING004;Cancelled;184;0;44150.80;0.00;1.00;1
+SUP004;PackPro Egypt;Alexandria;ING001;Received;10492;10492;1502296.23;1502296.23;4.03;40
+SUP005;United Wholesale;Cairo;ING014;Received;10990;10990;1402549.78;1402549.78;3.71;38
+SUP004;PackPro Egypt;Alexandria;ING015;Pending;574;0;43483.95;0.00;5.50;4
+SUP006;Fresh Valley;Tanta;ING006;Pending;1223;0;124577.38;0.00;3.83;6
+SUP007;Golden Dairy;Giza;ING001;Received;8510;8510;1133340.16;1133340.16;3.80;35
+SUP004;PackPro Egypt;Alexandria;ING008;Pending;1013;0;175933.98;0.00;3.33;3
+SUP006;Fresh Valley;Tanta;ING014;Pending;1352;0;165957.45;0.00;3.83;6
+SUP001;Delta Food Supply;Mansoura;ING009;Partially Received;1302;722;152584.66;82727.88;4.80;5
+SUP004;PackPro Egypt;Alexandria;ING002;Partially Received;2073;932;333493.08;143689.19;3.14;7
+SUP007;Golden Dairy;Giza;ING009;Pending;2136;0;187262.19;0.00;2.88;8
+SUP001;Delta Food Supply;Mansoura;ING015;Cancelled;1186;0;89013.64;0.00;4.00;4
+SUP004;PackPro Egypt;Alexandria;ING007;Received;7360;7360;953720.31;953720.31;3.76;25
+SUP001;Delta Food Supply;Mansoura;ING007;Cancelled;347;0;12956.98;0.00;4.00;1
+SUP008;Prime Ingredients;Alexandria;ING019;Partially Received;1429;684;242002.89;120224.55;3.50;6
+SUP001;Delta Food Supply;Mansoura;ING010;Partially Received;2067;950;233950.35;117553.01;3.43;7
+SUP004;PackPro Egypt;Alexandria;ING010;Partially Received;1771;846;212371.17;95656.23;4.00;7
+SUP004;PackPro Egypt;Alexandria;ING015;Cancelled;1525;0;126649.16;0.00;3.80;5
+SUP007;Golden Dairy;Giza;ING010;Pending;1061;0;131052.85;0.00;3.40;5
+SUP005;United Wholesale;Cairo;ING006;Received;8661;8661;1147301.31;1147301.31;3.44;34
+SUP001;Delta Food Supply;Mansoura;ING015;Received;6097;6097;597752.58;597752.58;3.57;28
+SUP007;Golden Dairy;Giza;ING016;Received;9435;9435;1243264.33;1243264.33;4.45;33
+SUP004;PackPro Egypt;Alexandria;ING007;Cancelled;1478;0;149384.47;0.00;5.20;5
+SUP007;Golden Dairy;Giza;ING002;Pending;2465;0;304588.29;0.00;3.67;6
+SUP002;Nile Fresh;Cairo;ING018;Partially Received;1292;787;150971.84;86707.57;4.50;4
+SUP008;Prime Ingredients;Alexandria;ING010;Pending;1448;0;178898.12;0.00;3.43;7
+SUP006;Fresh Valley;Tanta;ING005;Cancelled;654;0;107492.51;0.00;4.50;2
+SUP006;Fresh Valley;Tanta;ING013;Received;8070;8070;1126876.98;1126876.98;3.72;36
+SUP008;Prime Ingredients;Alexandria;ING020;Partially Received;1935;1182;380102.11;229434.12;2.67;6
+SUP008;Prime Ingredients;Alexandria;ING004;Partially Received;1632;776;224720.23;104628.83;3.29;7
+SUP003;Green Farm;Dakahlia;ING016;Received;7966;7966;1005683.39;1005683.39;4.19;32
+SUP001;Delta Food Supply;Mansoura;ING016;Pending;1649;0;258614.43;0.00;5.00;5
+SUP007;Golden Dairy;Giza;ING017;Pending;728;0;71193.30;0.00;2.50;4
+SUP005;United Wholesale;Cairo;ING007;Pending;430;0;5941.25;0.00;4.50;2
+SUP002;Nile Fresh;Cairo;ING016;Cancelled;159;0;31203.75;0.00;4.00;1
+SUP008;Prime Ingredients;Alexandria;ING009;Cancelled;1382;0;231573.79;0.00;4.00;4
+SUP002;Nile Fresh;Cairo;ING001;Pending;1936;0;224573.91;0.00;3.63;8
+SUP006;Fresh Valley;Tanta;ING007;Partially Received;1355;722;153814.05;88421.09;3.17;6
+SUP002;Nile Fresh;Cairo;ING011;Partially Received;666;323;58990.93;30237.25;2.75;4
+SUP003;Green Farm;Dakahlia;ING008;Pending;1963;0;345454.41;0.00;3.57;7
+SUP007;Golden Dairy;Giza;ING019;Partially Received;1280;643;56530.67;26542.26;2.25;4
+SUP001;Delta Food Supply;Mansoura;ING008;Pending;2077;0;259737.61;0.00;4.30;10
+SUP003;Green Farm;Dakahlia;ING017;Pending;1946;0;265090.36;0.00;4.67;6
+SUP008;Prime Ingredients;Alexandria;ING010;Cancelled;332;0;68045.06;0.00;6.00;2
+SUP004;PackPro Egypt;Alexandria;ING009;Partially Received;1464;584;224485.74;96952.74;5.67;6
+SUP005;United Wholesale;Cairo;ING014;Cancelled;750;0;122007.06;0.00;4.00;4
+SUP003;Green Farm;Dakahlia;ING011;Partially Received;414;170;92041.84;38352.20;3.50;2
+SUP004;PackPro Egypt;Alexandria;ING018;Partially Received;1575;652;233694.03;98592.15;3.83;6
+SUP008;Prime Ingredients;Alexandria;ING017;Pending;938;0;101507.00;0.00;3.33;3
+SUP003;Green Farm;Dakahlia;ING003;Partially Received;1275;658;240338.05;131759.03;3.60;5
+SUP008;Prime Ingredients;Alexandria;ING002;Cancelled;62;0;11742.18;0.00;7.00;1
+SUP008;Prime Ingredients;Alexandria;ING008;Received;12368;12368;1586627.51;1586627.51;4.72;46
+SUP002;Nile Fresh;Cairo;ING015;Received;7280;7280;1015049.33;1015049.33;3.36;28
+SUP003;Green Farm;Dakahlia;ING008;Cancelled;2213;0;243106.90;0.00;4.29;7
+SUP002;Nile Fresh;Cairo;ING016;Pending;2140;0;280560.91;0.00;2.75;8
+SUP008;Prime Ingredients;Alexandria;ING009;Pending;1816;0;233049.59;0.00;4.00;5
+SUP003;Green Farm;Dakahlia;ING001;Pending;2084;0;254322.82;0.00;3.70;10
+SUP007;Golden Dairy;Giza;ING008;Received;6392;6392;984765.09;984765.09;4.15;27
+SUP007;Golden Dairy;Giza;ING009;Cancelled;363;0;46104.63;0.00;3.00;1
+SUP008;Prime Ingredients;Alexandria;ING016;Received;9711;9711;1077393.61;1077393.61;3.62;37
+SUP008;Prime Ingredients;Alexandria;ING017;Cancelled;1327;0;222822.96;0.00;3.80;5
+SUP007;Golden Dairy;Giza;ING004;Partially Received;1312;646;78851.57;53173.44;2.75;4
+SUP008;Prime Ingredients;Alexandria;ING002;Pending;1253;0;120306.36;0.00;3.20;5
+SUP005;United Wholesale;Cairo;ING015;Received;9723;9723;1287048.81;1287048.81;4.32;41
+SUP001;Delta Food Supply;Mansoura;ING007;Received;9584;9584;1318926.86;1318926.86;3.86;35
+SUP004;PackPro Egypt;Alexandria;ING001;Pending;977;0;135136.19;0.00;3.43;7
+SUP006;Fresh Valley;Tanta;ING014;Cancelled;143;0;13001.56;0.00;3.00;1
+SUP002;Nile Fresh;Cairo;ING007;Cancelled;1002;0;109850.26;0.00;4.25;4
+SUP004;PackPro Egypt;Alexandria;ING015;Received;9261;9261;1289874.62;1289874.62;4.17;35
+SUP003;Green Farm;Dakahlia;ING001;Cancelled;477;0;52302.11;0.00;5.50;2
+SUP008;Prime Ingredients;Alexandria;ING001;Received;9688;9688;1298509.79;1298509.79;3.44;36
+SUP008;Prime Ingredients;Alexandria;ING012;Partially Received;1720;1105;193812.72;120067.16;3.57;7
+SUP003;Green Farm;Dakahlia;ING018;Partially Received;1217;790;233279.28;151477.83;5.33;3
+SUP002;Nile Fresh;Cairo;ING002;Partially Received;653;360;77363.78;42242.69;4.67;3
+SUP003;Green Farm;Dakahlia;ING007;Received;8114;8114;1136282.10;1136282.10;4.19;31
+SUP006;Fresh Valley;Tanta;ING005;Received;7483;7483;951015.63;951015.63;3.41;29
+SUP006;Fresh Valley;Tanta;ING016;Partially Received;591;305;101076.48;62177.70;3.67;3
+SUP005;United Wholesale;Cairo;ING008;Pending;2581;0;431219.63;0.00;3.22;9
+SUP004;PackPro Egypt;Alexandria;ING008;Received;10675;10675;1373483.82;1373483.82;3.81;37
+SUP003;Green Farm;Dakahlia;ING009;Partially Received;1400;763;154060.44;78883.60;3.60;5
+SUP007;Golden Dairy;Giza;ING002;Cancelled;300;0;46512.68;0.00;5.33;3
+SUP004;PackPro Egypt;Alexandria;ING003;Partially Received;2459;1388;393893.07;233747.96;3.56;9
+SUP001;Delta Food Supply;Mansoura;ING018;Partially Received;790;528;155712.90;106308.01;3.25;4
+SUP007;Golden Dairy;Giza;ING018;Pending;922;0;149605.22;0.00;3.50;4
+SUP004;PackPro Egypt;Alexandria;ING007;Pending;757;0;96020.99;0.00;2.67;3
+SUP002;Nile Fresh;Cairo;ING010;Pending;2020;0;242752.78;0.00;2.43;7
+SUP006;Fresh Valley;Tanta;ING006;Received;8926;8926;968298.62;968298.62;3.74;31
+SUP001;Delta Food Supply;Mansoura;ING014;Cancelled;261;0;34055.28;0.00;5.00;1
+SUP008;Prime Ingredients;Alexandria;ING018;Partially Received;195;84;41925.57;18249.69;1.50;2
+SUP005;United Wholesale;Cairo;ING016;Pending;259;0;23817.65;0.00;3.50;2
+SUP007;Golden Dairy;Giza;ING010;Received;8779;8779;1134288.42;1134288.42;4.26;34
+SUP004;PackPro Egypt;Alexandria;ING017;Pending;399;0;49140.84;0.00;2.00;1
+SUP002;Nile Fresh;Cairo;ING001;Received;8534;8534;1103924.61;1103924.61;3.53;30
+SUP003;Green Farm;Dakahlia;ING002;Pending;4234;0;580827.49;0.00;4.20;15
+SUP006;Fresh Valley;Tanta;ING005;Pending;1669;0;204248.08;0.00;4.67;6
+SUP002;Nile Fresh;Cairo;ING009;Partially Received;2360;1332;372511.47;205340.15;3.67;9
+SUP001;Delta Food Supply;Mansoura;ING001;Partially Received;715;392;99515.00;49318.60;4.33;3
+SUP001;Delta Food Supply;Mansoura;ING006;Cancelled;777;0;179062.62;0.00;1.50;2
+SUP006;Fresh Valley;Tanta;ING006;Cancelled;358;0;69650.10;0.00;5.50;2
+SUP007;Golden Dairy;Giza;ING009;Received;7641;7641;858452.55;858452.55;4.00;32
+SUP006;Fresh Valley;Tanta;ING001;Partially Received;1929;874;237995.82;107559.72;3.67;6
+SUP002;Nile Fresh;Cairo;ING017;Partially Received;1117;405;228903.00;82843.03;5.20;5
+SUP005;United Wholesale;Cairo;ING007;Cancelled;272;0;47284.48;0.00;1.00;1
+SUP007;Golden Dairy;Giza;ING012;Partially Received;497;255;110525.09;54461.30;3.67;3
+SUP002;Nile Fresh;Cairo;ING009;Pending;2467;0;364535.83;0.00;4.13;8
+SUP008;Prime Ingredients;Alexandria;ING003;Partially Received;188;131;25334.88;17653.56;1.00;1
+SUP002;Nile Fresh;Cairo;ING001;Cancelled;443;0;88161.23;0.00;6.00;2
+SUP001;Delta Food Supply;Mansoura;ING001;Pending;1716;0;124284.14;0.00;3.71;7
+SUP007;Golden Dairy;Giza;ING003;Pending;1476;0;186477.16;0.00;4.00;6
+SUP007;Golden Dairy;Giza;ING017;Cancelled;1134;0;221766.60;0.00;4.00;4
+SUP008;Prime Ingredients;Alexandria;ING008;Cancelled;735;0;133794.78;0.00;2.67;3
+SUP004;PackPro Egypt;Alexandria;ING014;Cancelled;813;0;118745.88;0.00;5.00;5
+SUP005;United Wholesale;Cairo;ING016;Partially Received;82;39;16422.14;7810.53;2.00;1
+SUP007;Golden Dairy;Giza;ING015;Received;7380;7380;1222356.64;1222356.64;4.16;31
+SUP005;United Wholesale;Cairo;ING005;Received;12075;12075;1633288.85;1633288.85;4.06;47
+SUP004;PackPro Egypt;Alexandria;ING008;Cancelled;744;0;104198.97;0.00;2.00;2
+SUP008;Prime Ingredients;Alexandria;ING011;Pending;536;0;28953.47;0.00;2.50;2
+SUP003;Green Farm;Dakahlia;ING015;Received;6500;6500;1000503.94;1000503.94;4.42;26
+SUP001;Delta Food Supply;Mansoura;ING015;Pending;1347;0;103660.31;0.00;4.50;6
+SUP006;Fresh Valley;Tanta;ING015;Pending;1269;0;190906.16;0.00;2.60;5
+SUP003;Green Farm;Dakahlia;ING004;Partially Received;714;233;75282.19;24452.91;6.25;4
+SUP005;United Wholesale;Cairo;ING013;Cancelled;560;0;56017.66;0.00;2.75;4
+SUP005;United Wholesale;Cairo;ING017;Partially Received;518;301;65347.62;40691.64;3.33;3
+SUP002;Nile Fresh;Cairo;ING015;Pending;1177;0;142119.93;0.00;2.75;4
+SUP004;PackPro Egypt;Alexandria;ING008;Partially Received;1201;422;119226.70;44791.39;3.33;3
+SUP003;Green Farm;Dakahlia;ING008;Received;8300;8300;994327.77;994327.77;3.29;35
+SUP008;Prime Ingredients;Alexandria;ING013;Partially Received;2853;1267;461056.65;203587.08;3.10;10
+SUP003;Green Farm;Dakahlia;ING009;Cancelled;75;0;8343.00;0.00;5.00;1
+SUP002;Nile Fresh;Cairo;ING017;Cancelled;1269;0;180143.15;0.00;2.50;4
+SUP002;Nile Fresh;Cairo;ING016;Received;7764;7764;1058976.61;1058976.61;3.78;32
+SUP008;Prime Ingredients;Alexandria;ING017;Received;10157;10157;1379395.01;1379395.01;4.26;35
+SUP002;Nile Fresh;Cairo;ING008;Pending;2069;0;251408.45;0.00;3.86;7
+SUP005;United Wholesale;Cairo;ING006;Cancelled;268;0;55770.8;0.0;7.00;1
+SUP002;Nile Fresh;Cairo;ING012;Partially Received;410;226;39331.30;21680.18;6.00;1
+SUP006;Fresh Valley;Tanta;ING006;Partially Received;967;451;153463.55;61701.53;4.80;5
+SUP007;Golden Dairy;Giza;ING016;Cancelled;284;0;68901.24;0.00;1.00;1
+SUP003;Green Farm;Dakahlia;ING018;Pending;1638;0;284566.33;0.00;3.83;6
+SUP008;Prime Ingredients;Alexandria;ING001;Pending;694;0;41955.56;0.00;3.33;3
+SUP008;Prime Ingredients;Alexandria;ING003;Cancelled;884;0;87844.49;0.00;3.00;3
+SUP006;Fresh Valley;Tanta;ING012;Received;9283;9283;984788.17;984788.17;4.17;35
+SUP005;United Wholesale;Cairo;ING001;Partially Received;1036;577;154274.54;90716.88;5.25;4
+SUP001;Delta Food Supply;Mansoura;ING009;Pending;1624;0;189238.51;0.00;4.38;8
+SUP007;Golden Dairy;Giza;ING011;Partially Received;690;360;98778.90;46755.28;2.50;2
+SUP001;Delta Food Supply;Mansoura;ING002;Partially Received;844;485;130251.96;79602.97;4.33;3
+SUP004;PackPro Egypt;Alexandria;ING019;Partially Received;1227;582;224219.51;107847.91;4.20;5
+SUP003;Green Farm;Dakahlia;ING010;Partially Received;2594;1427;360063.13;200225.49;3.50;8
+SUP007;Golden Dairy;Giza;ING008;Pending;1733;0;195380.98;0.00;4.29;7
+SUP006;Fresh Valley;Tanta;ING017;Partially Received;513;297;71760.11;41848.24;6.50;2
+SUP003;Green Farm;Dakahlia;ING019;Partially Received;1139;546;169143.38;84924.80;4.60;5
+SUP003;Green Farm;Dakahlia;ING015;Cancelled;189;0;24254.10;0.00;4.00;2
+SUP003;Green Farm;Dakahlia;ING010;Received;10846;10846;1550113.67;1550113.67;4.31;39
+SUP002;Nile Fresh;Cairo;ING001;Partially Received;1191;718;230723.04;142888.20;6.00;3
+SUP002;Nile Fresh;Cairo;ING006;Cancelled;919;0;135707.48;0.00;4.80;5
+SUP003;Green Farm;Dakahlia;ING007;Pending;1898;0;318342.00;0.00;3.43;7
+SUP008;Prime Ingredients;Alexandria;ING018;Cancelled;36;0;7505.28;0.00;2.00;1
+SUP007;Golden Dairy;Giza;ING005;Partially Received;525;376;94838.31;73112.26;2.00;2
+SUP008;Prime Ingredients;Alexandria;ING016;Pending;1506;0;189193.61;0.00;3.40;5
+SUP001;Delta Food Supply;Mansoura;ING017;Partially Received;1390;603;226143.00;97171.97;6.00;5
+SUP001;Delta Food Supply;Mansoura;ING006;Received;8697;8697;1004040.02;1004040.02;3.44;27
+SUP006;Fresh Valley;Tanta;ING013;Cancelled;451;0;77478.34;0.00;5.00;3
+SUP008;Prime Ingredients;Alexandria;ING002;Received;7869;7869;1037345.49;1037345.49;3.45;33
+SUP004;PackPro Egypt;Alexandria;ING002;Pending;2062;0;230954.13;0.00;3.25;8
+SUP007;Golden Dairy;Giza;ING001;Cancelled;317;0;56404.18;0.00;6.50;2
+SUP004;PackPro Egypt;Alexandria;ING014;Received;11179;11179;1576928.65;1576928.65;3.98;42
+SUP005;United Wholesale;Cairo;ING015;Pending;1632;0;223715.10;0.00;3.50;6
+SUP004;PackPro Egypt;Alexandria;ING009;Cancelled;1430;0;222349.07;0.00;5.50;6
+SUP004;PackPro Egypt;Alexandria;ING020;Partially Received;2779;1523;387433.57;222947.23;3.20;10
+SUP006;Fresh Valley;Tanta;ING002;Partially Received;1982;1108;167153.91;96488.37;3.86;7
+SUP003;Green Farm;Dakahlia;ING003;Pending;1828;0;259370.45;0.00;4.43;7
+SUP007;Golden Dairy;Giza;ING019;Pending;1408;0;181940.87;0.00;3.33;6
+SUP002;Nile Fresh;Cairo;ING010;Received;4489;4489;514259.18;514259.18;3.55;20
+SUP003;Green Farm;Dakahlia;ING011;Pending;706;0;91794.95;0.00;3.00;3
+SUP008;Prime Ingredients;Alexandria;ING004;Pending;1719;0;148163.28;0.00;2.86;7
+SUP004;PackPro Egypt;Alexandria;ING004;Partially Received;1552;766;209028.66;103553.56;3.50;4
+SUP006;Fresh Valley;Tanta;ING007;Cancelled;294;0;48758.1;0.0;5.50;2
+SUP003;Green Farm;Dakahlia;ING008;Partially Received;1695;773;231247.74;103471.81;4.57;7
+SUP007;Golden Dairy;Giza;ING011;Cancelled;2180;0;330995.21;0.00;6.33;6
+SUP002;Nile Fresh;Cairo;ING003;Pending;2173;0;306751.62;0.00;3.00;9
+SUP001;Delta Food Supply;Mansoura;ING019;Partially Received;2520;1301;383432.00;209859.70;4.22;9
+SUP007;Golden Dairy;Giza;ING003;Cancelled;313;0;11327.47;0.00;5.00;1
+SUP008;Prime Ingredients;Alexandria;ING010;Partially Received;1086;648;97353.16;55959.48;1.67;3
+SUP005;United Wholesale;Cairo;ING009;Pending;2068;0;233563.74;0.00;3.57;7
+SUP008;Prime Ingredients;Alexandria;ING015;Cancelled;153;0;20033.82;0.00;6.00;1
+SUP005;United Wholesale;Cairo;ING017;Pending;1285;0;238430.03;0.00;4.60;5
+SUP006;Fresh Valley;Tanta;ING010;Partially Received;1046;649;171140.44;105700.11;4.33;3
+SUP002;Nile Fresh;Cairo;ING002;Received;8144;8144;909637.90;909637.90;3.88;40
+SUP006;Fresh Valley;Tanta;ING004;Pending;1012;0;139690.53;0.00;3.33;6
+SUP006;Fresh Valley;Tanta;ING015;Cancelled;640;0;89457.93;0.00;6.50;2
+SUP008;Prime Ingredients;Alexandria;ING011;Received;7286;7286;882706.29;882706.29;4.04;25
+SUP002;Nile Fresh;Cairo;ING014;Cancelled;304;0;67594.40;0.00;1.00;1
+SUP004;PackPro Egypt;Alexandria;ING018;Pending;856;0;61946.50;0.00;2.33;3
+SUP004;PackPro Egypt;Alexandria;ING005;Received;10056;10056;1194387.28;1194387.28;4.34;38
+SUP007;Golden Dairy;Giza;ING018;Cancelled;769;0;168074.95;0.00;5.67;3
+SUP003;Green Farm;Dakahlia;ING014;Received;6176;6176;854033.12;854033.12;3.81;26
+SUP007;Golden Dairy;Giza;ING020;Pending;1180;0;110195.22;0.00;3.86;7
+SUP006;Fresh Valley;Tanta;ING016;Pending;843;0;72716.12;0.00;4.75;4
+SUP008;Prime Ingredients;Alexandria;ING019;Pending;551;0;132267.71;0.00;3.33;3
+SUP005;United Wholesale;Cairo;ING001;Cancelled;973;0;135477.66;0.00;3.00;5
+SUP007;Golden Dairy;Giza;ING004;Pending;1626;0;108163.38;0.00;4.50;6
+SUP005;United Wholesale;Cairo;ING010;Pending;1806;0;222500.36;0.00;5.13;8
+SUP007;Golden Dairy;Giza;ING013;Partially Received;1303;599;110312.68;49104.10;4.75;4
+SUP001;Delta Food Supply;Mansoura;ING017;Cancelled;1820;0;277118.58;0.00;2.00;5
+SUP004;PackPro Egypt;Alexandria;ING006;Pending;1971;0;174438.03;0.00;3.80;5
+SUP007;Golden Dairy;Giza;ING009;Partially Received;2275;1113;271707.74;142887.44;4.90;10
+SUP001;Delta Food Supply;Mansoura;ING002;Pending;1664;0;231079.76;0.00;5.22;9
+SUP001;Delta Food Supply;Mansoura;ING012;Partially Received;628;207;101592.03;34004.32;5.00;2
+SUP005;United Wholesale;Cairo;ING003;Partially Received;1031;488;110386.21;56424.42;3.25;4
+SUP004;PackPro Egypt;Alexandria;ING010;Received;10257;10257;1354209.51;1354209.51;3.94;36
+SUP003;Green Farm;Dakahlia;ING010;Cancelled;813;0;92386.95;0.00;5.00;3
+SUP007;Golden Dairy;Giza;ING014;Received;6298;6298;870303.36;870303.36;3.79;24
+SUP003;Green Farm;Dakahlia;ING018;Cancelled;1496;0;251942.70;0.00;3.57;7
+SUP001;Delta Food Supply;Mansoura;ING017;Pending;1060;0;70304.16;0.00;3.00;4
+SUP008;Prime Ingredients;Alexandria;ING018;Received;7052;7052;856169.59;856169.59;3.93;28
+SUP007;Golden Dairy;Giza;ING006;Received;7650;7650;969115.09;969115.09;3.48;29
+SUP006;Fresh Valley;Tanta;ING020;Cancelled;726;0;43816.27;0.00;2.50;2
+SUP005;United Wholesale;Cairo;ING004;Received;8530;8530;1099582.24;1099582.24;3.48;31
+SUP004;PackPro Egypt;Alexandria;ING003;Pending;738;0;125001.90;0.00;4.00;3
+SUP001;Delta Food Supply;Mansoura;ING001;Cancelled;523;0;112925.96;0.00;4.67;3
+SUP006;Fresh Valley;Tanta;ING011;Received;9040;9040;1108810.14;1108810.14;4.18;33
+SUP006;Fresh Valley;Tanta;ING001;Pending;790;0;130658.43;0.00;4.33;3
+SUP006;Fresh Valley;Tanta;ING003;Received;5075;5075;608499.72;608499.72;4.60;20
+SUP005;United Wholesale;Cairo;ING018;Partially Received;637;218;73600.74;23816.60;3.25;4
+SUP005;United Wholesale;Cairo;ING020;Cancelled;585;0;33850.61;0.00;6.00;3
+SUP003;Green Farm;Dakahlia;ING020;Partially Received;704;367;93716.15;59902.01;2.67;3
+SUP008;Prime Ingredients;Alexandria;ING006;Partially Received;2019;1074;265265.92;143361.58;4.33;6
+SUP002;Nile Fresh;Cairo;ING009;Cancelled;381;0;65913.0;0.0;2.00;1
+SUP006;Fresh Valley;Tanta;ING005;Partially Received;870;402;135718.04;62055.74;2.75;4
+SUP002;Nile Fresh;Cairo;ING004;Partially Received;447;220;16559.07;7664.54;2.33;3
+SUP003;Green Farm;Dakahlia;ING006;Pending;1435;0;247125.38;0.00;3.25;4
+SUP001;Delta Food Supply;Mansoura;ING008;Cancelled;730;0;76593.08;0.00;2.50;2
+SUP003;Green Farm;Dakahlia;ING019;Pending;2103;0;313680.58;0.00;4.33;6
+SUP005;United Wholesale;Cairo;ING016;Cancelled;383;0;50582.81;0.00;4.00;1
+SUP007;Golden Dairy;Giza;ING007;Pending;2284;0;377770.87;0.00;4.33;9
+SUP008;Prime Ingredients;Alexandria;ING003;Received;5939;5939;749775.31;749775.31;3.89;28
+SUP005;United Wholesale;Cairo;ING001;Pending;1119;0;105642.61;0.00;4.00;5
+SUP004;PackPro Egypt;Alexandria;ING013;Received;9245;9245;1430473.32;1430473.32;3.35;31
+SUP007;Golden Dairy;Giza;ING011;Pending;903;0;109428.85;0.00;4.60;5
+SUP001;Delta Food Supply;Mansoura;ING010;Pending;1471;0;246800.27;0.00;4.57;7
+SUP005;United Wholesale;Cairo;ING011;Partially Received;906;551;121963.56;75548.55;1.67;3
+SUP004;PackPro Egypt;Alexandria;ING007;Partially Received;781;416;144503.49;77605.77;5.00;5
+SUP003;Green Farm;Dakahlia;ING011;Received;8280;8280;1348283.73;1348283.73;4.21;33
+SUP003;Green Farm;Dakahlia;ING005;Partially Received;730;236;28825.24;10429.40;3.00;3
+SUP001;Delta Food Supply;Mansoura;ING005;Received;9507;9507;1082013.84;1082013.84;4.40;35
+SUP001;Delta Food Supply;Mansoura;ING003;Partially Received;1500;754;251344.46;142132.30;3.80;5
+SUP006;Fresh Valley;Tanta;ING018;Received;7372;7372;970238.11;970238.11;3.87;30
+SUP006;Fresh Valley;Tanta;ING019;Pending;1719;0;239566.42;0.00;3.33;6
+SUP002;Nile Fresh;Cairo;ING018;Pending;2528;0;262429.45;0.00;3.88;8
+SUP002;Nile Fresh;Cairo;ING017;Received;9812;9812;1362946.54;1362946.54;4.06;36
+SUP005;United Wholesale;Cairo;ING004;Partially Received;229;177;39113.2;30231.6;4.00;1
+SUP002;Nile Fresh;Cairo;ING002;Pending;2141;0;385806.62;0.00;3.78;9
+SUP007;Golden Dairy;Giza;ING014;Partially Received;2097;1086;304110.91;149461.07;3.13;8
+SUP006;Fresh Valley;Tanta;ING008;Cancelled;173;0;28098.66;0.00;1.00;1
+SUP001;Delta Food Supply;Mansoura;ING004;Received;6132;6132;735643.79;735643.79;3.85;27
+SUP005;United Wholesale;Cairo;ING009;Cancelled;1531;0;200586.16;0.00;2.20;5
+SUP006;Fresh Valley;Tanta;ING011;Partially Received;934;370;116063.26;45076.40;3.67;3
+SUP001;Delta Food Supply;Mansoura;ING003;Pending;1216;0;203556.34;0.00;5.50;4
+SUP002;Nile Fresh;Cairo;ING003;Received;7825;7825;1040925.10;1040925.10;3.86;28
+SUP004;PackPro Egypt;Alexandria;ING011;Partially Received;1587;607;205506.72;83864.56;2.50;4
+SUP003;Green Farm;Dakahlia;ING005;Received;9576;9576;1256514.59;1256514.59;3.57;30
+SUP004;PackPro Egypt;Alexandria;ING016;Cancelled;60;0;4710.0;0.0;6.00;1
+SUP003;Green Farm;Dakahlia;ING013;Received;8414;8414;893242.20;893242.20;4.03;32
+SUP008;Prime Ingredients;Alexandria;ING004;Received;11641;11641;1406375.85;1406375.85;4.00;44
+SUP004;PackPro Egypt;Alexandria;ING005;Partially Received;283;79;10394.59;2901.67;2.00;1
+SUP008;Prime Ingredients;Alexandria;ING016;Cancelled;42;0;1026.06;0.00;5.00;1
+SUP003;Green Farm;Dakahlia;ING003;Cancelled;1284;0;130595.14;0.00;1.80;5
+SUP003;Green Farm;Dakahlia;ING007;Partially Received;950;538;136075.43;96979.26;3.33;3
+SUP005;United Wholesale;Cairo;ING010;Partially Received;1899;819;226501.50;96662.91;4.83;6
+SUP003;Green Farm;Dakahlia;ING010;Pending;2978;0;333425.40;0.00;5.60;10
+SUP004;PackPro Egypt;Alexandria;ING005;Pending;1003;0;132917.25;0.00;3.67;3
+SUP007;Golden Dairy;Giza;ING020;Received;6953;6953;894294.14;894294.14;3.60;30
+SUP007;Golden Dairy;Giza;ING004;Cancelled;893;0;164485.05;0.00;4.00;3
+SUP005;United Wholesale;Cairo;ING019;Received;7127;7127;1133001.06;1133001.06;4.53;30
+SUP004;PackPro Egypt;Alexandria;ING006;Received;8781;8781;1148625.63;1148625.63;3.87;31
+SUP004;PackPro Egypt;Alexandria;ING001;Cancelled;2412;0;271341.29;0.00;5.43;7
+SUP001;Delta Food Supply;Mansoura;ING011;Partially Received;961;611;100923.91;66481.59;2.83;6
+SUP007;Golden Dairy;Giza;ING008;Partially Received;2577;1251;324786.48;155443.57;3.42;12
+SUP005;United Wholesale;Cairo;ING018;Pending;1079;0;92264.76;0.00;4.00;4
+SUP002;Nile Fresh;Cairo;ING015;Cancelled;695;0;107187.64;0.00;4.00;3
+SUP006;Fresh Valley;Tanta;ING003;Pending;672;0;108180.66;0.00;3.33;3
+SUP002;Nile Fresh;Cairo;ING010;Partially Received;1000;406;138284.09;52944.11;5.00;3
+SUP003;Green Farm;Dakahlia;ING004;Pending;667;0;67964.94;0.00;5.25;4
+SUP007;Golden Dairy;Giza;ING019;Cancelled;1140;0;121176.66;0.00;2.67;3
+SUP003;Green Farm;Dakahlia;ING013;Partially Received;1321;937;156525.62;119005.64;4.20;5
+SUP005;United Wholesale;Cairo;ING010;Received;8187;8187;1036839.23;1036839.23;3.91;33
+SUP004;PackPro Egypt;Alexandria;ING019;Pending;970;0;134301.57;0.00;3.83;6
+SUP008;Prime Ingredients;Alexandria;ING010;Received;6941;6941;890087.69;890087.69;3.90;29
+SUP008;Prime Ingredients;Alexandria;ING019;Received;9177;9177;1373145.38;1373145.38;3.94;36
+SUP002;Nile Fresh;Cairo;ING019;Partially Received;1817;1050;248679.47;144445.29;3.17;6
+SUP007;Golden Dairy;Giza;ING010;Cancelled;993;0;129628.76;0.00;2.67;3
+SUP004;PackPro Egypt;Alexandria;ING011;Pending;1308;0;197254.72;0.00;3.20;5
+SUP006;Fresh Valley;Tanta;ING010;Received;8942;8942;1233867.33;1233867.33;3.91;35
+SUP008;Prime Ingredients;Alexandria;ING018;Pending;1091;0;220389.95;0.00;4.50;4
+SUP001;Delta Food Supply;Mansoura;ING004;Partially Received;761;354;83078.79;36732.20;3.67;3
+SUP008;Prime Ingredients;Alexandria;ING001;Cancelled;639;0;88969.90;0.00;4.00;3
+SUP006;Fresh Valley;Tanta;ING019;Received;7963;7963;1287634.24;1287634.24;3.76;34
+SUP003;Green Farm;Dakahlia;ING012;Partially Received;1613;765;180669.61;77352.05;4.00;8
+SUP004;PackPro Egypt;Alexandria;ING010;Pending;309;0;37447.42;0.00;5.00;3
+SUP008;Prime Ingredients;Alexandria;ING005;Partially Received;179;136;30625.11;23268.24;2.00;1
+SUP002;Nile Fresh;Cairo;ING008;Cancelled;1087;0;155796.77;0.00;5.25;4
+SUP002;Nile Fresh;Cairo;ING003;Partially Received;1286;493;107255.93;40193.03;4.40;5
+SUP007;Golden Dairy;Giza;ING013;Received;7038;7038;1062532.06;1062532.06;4.45;29
+SUP004;PackPro Egypt;Alexandria;ING004;Pending;945;0;132530.54;0.00;3.00;5
+SUP003;Green Farm;Dakahlia;ING017;Cancelled;489;0;27730.19;0.00;3.33;3
+SUP001;Delta Food Supply;Mansoura;ING018;Pending;2550;0;348749.52;0.00;4.60;10
+SUP007;Golden Dairy;Giza;ING006;Pending;3200;0;498674.64;0.00;3.77;13
+SUP005;United Wholesale;Cairo;ING003;Received;11285;11285;1559738.29;1559738.29;3.76;41
+SUP007;Golden Dairy;Giza;ING020;Partially Received;2439;1171;264239.56;122814.10;4.88;8
+SUP004;PackPro Egypt;Alexandria;ING002;Cancelled;284;0;34294.54;0.00;4.00;2
+SUP004;PackPro Egypt;Alexandria;ING012;Received;6913;6913;837301.20;837301.20;4.14;28
+SUP005;United Wholesale;Cairo;ING015;Cancelled;200;0;10348.00;0.00;1.00;1
+SUP001;Delta Food Supply;Mansoura;ING010;Received;8975;8975;1309093.46;1309093.46;3.47;32
+SUP006;Fresh Valley;Tanta;ING004;Received;7984;7984;1271343.12;1271343.12;4.30;30
+SUP008;Prime Ingredients;Alexandria;ING011;Partially Received;787;311;152014.82;63321.78;3.00;3
+SUP003;Green Farm;Dakahlia;ING006;Received;6126;6126;798557.77;798557.77;4.64;25
+SUP003;Green Farm;Dakahlia;ING002;Cancelled;1049;0;148611.36;0.00;3.20;5
+SUP004;PackPro Egypt;Alexandria;ING006;Partially Received;1742;773;173483.72;68103.36;3.56;9
+SUP002;Nile Fresh;Cairo;ING017;Pending;3279;0;453508.71;0.00;2.85;13
+SUP005;United Wholesale;Cairo;ING019;Partially Received;1562;619;150491.42;53883.84;4.40;5
+SUP006;Fresh Valley;Tanta;ING004;Partially Received;377;231;74567.86;46242.92;3.00;3
+SUP003;Green Farm;Dakahlia;ING006;Partially Received;1700;787;218173.54;100163.10;2.43;7
+SUP006;Fresh Valley;Tanta;ING018;Pending;1023;0;84504.04;0.00;4.00;4
+SUP002;Nile Fresh;Cairo;ING018;Received;5312;5312;815650.48;815650.48;3.61;23
+SUP005;United Wholesale;Cairo;ING002;Pending;2772;0;371547.47;0.00;4.30;10
+SUP001;Delta Food Supply;Mansoura;ING009;Cancelled;68;0;9145.32;0.00;3.00;1
+SUP007;Golden Dairy;Giza;ING007;Received;8408;8408;1231097.68;1231097.68;3.71;35
+SUP008;Prime Ingredients;Alexandria;ING003;Pending;468;0;66569.86;0.00;2.25;4
+SUP001;Delta Food Supply;Mansoura;ING019;Received;8065;8065;1068425.76;1068425.76;4.03;34
+SUP004;PackPro Egypt;Alexandria;ING017;Cancelled;499;0;103537.38;0.00;3.33;3
+SUP007;Golden Dairy;Giza;ING012;Pending;2922;0;415845.49;0.00;4.09;11
+SUP004;PackPro Egypt;Alexandria;ING012;Partially Received;1112;416;136362.42;52008.85;4.00;4

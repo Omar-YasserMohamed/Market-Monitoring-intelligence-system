@@ -1,0 +1,6 @@
+branch_id,branch_name,city,address,is_active
+"BR001","Mansoura Downtown","Mansoura","El Gomhoria Street, Mansoura","true"
+"BR002","Talkha Branch","Talkha","Talkha Main Road, Talkha","true"
+"BR003","New Cairo Branch","Cairo","Fifth Settlement, Cairo","true"
+"BR004","Mansoura University Branch","Mansoura","University District, Mansoura","true"
+"BR005","Nasr City Branch","Cairo","Nasr City, Cairo","true"
