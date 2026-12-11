@@ -5,6 +5,7 @@
 *.env
 *.pem
 *.key
+**/.streamlit/secrets.toml
 
 # Python artifacts
 __pycache__/
@@ -39,3 +40,7 @@ airflow/logs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Include the project data files as requested.
+!data/
+!data/**
