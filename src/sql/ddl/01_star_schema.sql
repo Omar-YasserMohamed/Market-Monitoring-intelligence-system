@@ -27,7 +27,8 @@ CREATE TABLE IF NOT EXISTS dim_time (
   UNIQUE KEY uq_dim_time_full_time (full_time)
 ) ENGINE=InnoDB;
 
-
+-- Descriptive source dimensions use SCD Type 1: no historical source versions
+-- are supplied. Add SCD2 only if effective-dated source history becomes available.
 CREATE TABLE IF NOT EXISTS dim_branch (
   branch_key BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
   branch_id VARCHAR(32) NOT NULL,
