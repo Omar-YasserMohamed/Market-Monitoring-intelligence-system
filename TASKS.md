@@ -27,6 +27,7 @@
   - [x] Review historical stockout observability; source has a single current inventory snapshot and no stockout transaction type, so historical stockout events/duration cannot be measured
 - [x] Rerun Silver data-quality checks and review Gold outputs (25 Silver schemas/keys, order-item financial math, and 12 selected foreign keys passed; Gold schemas/counts reviewed)
 - [x] Commit and push the project files to GitHub on `feature/lakehouse-etl` (commit `348b2f4`)
+- [x] Upload all 85 files under `data/` (209.71 MiB) to the public GitHub repository (commit `0340b4e`)
 - [ ] Open PR from `feature/lakehouse-etl` to `main` after the views and dashboard are validated
 
 ---

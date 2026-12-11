@@ -118,3 +118,4 @@
 - Moved the root `app.py` into `src/bi/app.py`; aligned chart fields with the view outputs, moved Streamlit page configuration before other Streamlit calls, and removed the embedded password in favor of environment variables or Streamlit secrets.
 - Added BI dependencies, setup instructions, a secrets example, and a Git ignore rule for the real local Streamlit secrets file.
 - Python syntax compilation passed and stale schema names were checked. The sales views have not yet been executed in MySQL, and the dashboard has not yet been run. Rotate the old password before using/sharing the dashboard.
+- Uploaded the complete `data/` directory (85 files, 209.71 MiB) to the public GitHub repo on `feature/lakehouse-etl` in commit `0340b4e`; the user explicitly approved public visibility.
