@@ -26,7 +26,8 @@
   - [x] Current inventory status by branch/item; 100 rows at the 2026-10-31 23:59 snapshot, 7 at/below reorder level and 0 zero-stock items
   - [x] Review historical stockout observability; source has a single current inventory snapshot and no stockout transaction type, so historical stockout events/duration cannot be measured
 - [x] Rerun Silver data-quality checks and review Gold outputs (25 Silver schemas/keys, order-item financial math, and 12 selected foreign keys passed; Gold schemas/counts reviewed)
-- [ ] Open PR from `feature/lakehouse-etl` to `main`
+- [x] Commit and push the project files to GitHub on `feature/lakehouse-etl` (commit `348b2f4`)
+- [ ] Open PR from `feature/lakehouse-etl` to `main` after the views and dashboard are validated
 
 ---
 
@@ -55,4 +56,4 @@
 ## Recommended Next Steps
 1. Run `src/sql/views/01_sales_data_marts.sql` on `restaurant_dwh`, then configure and run the Streamlit sales dashboard.
 2. Build the remaining order-delivery, inventory/replenishment, and procurement dashboards.
-3. Commit/push and open a PR to `main` when the project is ready.
+3. Open a PR from `feature/lakehouse-etl` to `main` when the remaining BI work is ready.

@@ -103,7 +103,8 @@
 - [x] Align the 10 sales data mart view definitions and the Streamlit sales dashboard with the current DWH schema.
 - [ ] Apply the views in MySQL, configure Streamlit secrets, and smoke-test the dashboard.
 - [ ] Build the remaining DWH subject-area dashboards, then validate and package them.
-- [ ] Commit/push `feature/lakehouse-etl` and open a PR to `main` when the solo project is ready.
+- [x] Push the current project changes to GitHub on `feature/lakehouse-etl` (commit `348b2f4`).
+- [ ] Open a PR to `main` after the DWH views and dashboard are validated and the remaining BI work is complete.
 
 ### 13. MySQL Loader Implementation
 - Added `src/sql/loaders/load_to_mysql.py` with direct CSV-to-table mappings, clear per-subject load functions, 500-row batches, and `ON DUPLICATE KEY UPDATE` for repeatable runs. The password is requested with a hidden prompt and is not saved by the script.
