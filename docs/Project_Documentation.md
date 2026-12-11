@@ -3,13 +3,13 @@
 **Project documentation**  
 **Architecture:** Batch medallion lakehouse and analytics warehouse  
 **Status date:** 11 December 2026  
-**Team:** Two contributors
+**Owner:** Omar (solo project)
 
 ## 1. Executive summary
 
-This project builds an analytics platform for a multi-branch restaurant chain. It prepares operational CSV data for analysis through Bronze, Silver, and Gold data layers, with a planned PostgreSQL warehouse and BI dashboards. The current implementation is centered on batch processing. The project scope covers sales, order fulfillment, replenishment, warehouse allocation, inventory, procurement, and supplier performance.
+This project builds an analytics platform for a multi-branch restaurant chain. It prepares operational CSV data for analysis through Bronze, Silver, and Gold data layers, with a planned MySQL warehouse and BI dashboards. The current implementation is centered on batch processing. The project scope covers sales, order fulfillment, replenishment, warehouse allocation, inventory, procurement, and supplier performance.
 
-The lakehouse currently contains 25 source tables, partitioned Bronze snapshots, 25 Silver CSV tables, and five Gold outputs. Talend Open Studio is used for the delivered Silver and Gold transformations. A Python reference script is present for Bronze ingestion, and a Python data-quality script describes checks for Silver data.
+The lakehouse currently contains 25 source tables, partitioned Bronze snapshots, 25 Silver CSV tables, and seven Gold outputs. Talend Open Studio is used for the delivered Silver and Gold transformations; a Python batch job generates the inventory Gold metrics. A Python reference script is present for Bronze ingestion, and a Python data-quality script checks Silver data.
 
 ## 2. Business context and goals
 
@@ -30,11 +30,11 @@ flowchart LR
   A[25 source CSV tables] --> B[Bronze snapshots\nCSV, date partitioned]
   B --> C[Silver tables\ncleaned and typed CSV]
   C --> D[Gold metrics\nTalend jobs]
-  D -. planned .-> E[PostgreSQL star schema]
+  D -. planned .-> E[MySQL star schema]
   E -. planned .-> F[BI dashboards]
 ```
 
-The data flows from local source CSVs into date-partitioned Bronze snapshots, then into cleaned Silver tables and business-focused Gold outputs. PostgreSQL loading and BI dashboards are planned downstream components; they are not represented as completed deliverables in the current repository state.
+The data flows from local source CSVs into date-partitioned Bronze snapshots, then into cleaned Silver tables and business-focused Gold outputs. MySQL loading and BI dashboards are planned downstream components; they are not represented as completed deliverables in the current repository state.
 
 ## 4. Data scope
 
@@ -70,6 +70,8 @@ Silver outputs are stored as CSV under `data/silver/<table>/<table>.csv`. The pr
 | `replenishment_fulfillment/replenishment_fulfillment.csv` | 12,000 | Request-item quantities, unfulfilled quantity, and fulfillment rate |
 | `nearest_first_allocation/nearest_first_summary.csv` | 5 | Branch-level nearest-first allocation summary |
 | `procurement_supplier_performance/supplier_performance.csv` | 619 | Supplier, item, and purchase-order-status performance rows |
+| `inventory_consumption_monthly/inventory_consumption_monthly.csv` | 1,224 | Branch/item/month consumption from transaction events |
+| `inventory_stock_status/inventory_stock_status.csv` | 100 | Current branch/item stock and reorder status at 2026-10-31 23:59 |
 
 Gold outputs are stored under `data/gold/`. Counts above are a snapshot of the files inspected on 11 December 2026; they are not guarantees about future runs.
 
@@ -81,7 +83,7 @@ The job was run successfully in Talend on 10 December 2026 (exit code 0). The ge
 
 ## 7. Data quality and verification
 
-`src/quality_tests/dq_checks.py` contains checks for Silver schema agreement with the manifest, null and duplicate primary keys, order-line quantity and financial arithmetic, and selected foreign-key relationships. The progress notes report that these checks were run previously. This documentation pass independently counted current CSV rows and inspected the current Gold output; it did not rerun the quality script or the Talend jobs other than the supplier job described above.
+`src/quality_tests/dq_checks.py` checks Silver schema agreement with the manifest, null and duplicate primary keys, order-line quantity and financial arithmetic, and selected foreign-key relationships. It was rerun on 11 December 2026; all 25 schemas/keys, financial checks, and 12 selected foreign-key checks passed. Gold CSV row shapes and output totals were also reviewed.
 
 Current state checks identified:
 
@@ -89,6 +91,7 @@ Current state checks identified:
 2. **Bronze duplicate removed:** the byte-identical extra `replenishment_request_items.csv` copy was removed from the `replenishment_requests` partition; the canonical table-partitioned file was preserved.
 3. **Branch sales timestamp mapping fixed:** `tMap_1` now passes through the Date-typed `order_datetime`; `tMap_3` derives `order_date` and `order_hour` from its connected input. The regenerated output has 39,312 rows, all 24 hours, and 100,000 total orders.
 4. **Bronze implementation mismatch:** the reference ingestion script writes Parquet, while the current Bronze snapshot files are CSV.
+5. **Inventory metrics added:** monthly consumption aggregates reconcile to all 35,049 consumption transactions (211,789.00 total units); the shared branch stock snapshot has 7 items at/below reorder level and 0 at zero stock. Historical stockout duration is unavailable from the single snapshot.
 
 The remaining observations are recorded as follow-up items rather than silently described as resolved.
 
@@ -100,16 +103,16 @@ The remaining observations are recorded as follow-up items rather than silently 
 - Bronze and Silver layer snapshots.
 - Silver quality-check script.
 - Gold outputs for branch sales, order lifecycle, replenishment fulfillment, nearest-first allocation, and procurement supplier performance.
+- Gold outputs for monthly inventory consumption and current branch inventory status.
 - Talend supplier performance job run successfully with its output saved to the project Gold folder.
 
 ### Remaining work
 
-- Verify the branch sales hour parsing and expected hourly grain.
-- Build Gold inventory consumption and stockout metrics.
 - Reconcile Bronze storage format and the reference ingestion script.
-- Design the PostgreSQL dimensional schema, loader, and analytical views.
+- Execute and validate the initial schema on the running local MySQL 8.0.46 instance; the MySQL Workbench login is waiting for manual password entry.
+- Build the MySQL loader and analytical views.
 - Build and document BI dashboards and an execution/orchestration approach if these remain in scope.
-- Update the project progress checklist and branch/PR handoff when those deliverables are complete.
+- Update the project progress checklist and open a pull request when those deliverables are complete.
 
 ## 9. Repository map
 
@@ -123,10 +126,14 @@ docs/
   Business Understanding.pdf    Business scope and questions
   Project_Documentation.md      This editable project document
   Project_Documentation.pdf     PDF edition of this document
-  PROJECT_PLAN_2_PERSONS.md     Team responsibilities and project plan
+  PROJECT_PLAN_SOLO.md          Single-owner project plan
+  DWH_BI_PLAN.md                MySQL DWH/BI implementation sequence
 src/
   quality_tests/dq_checks.py    Silver data-quality checks
   spark_jobs/bronze_ingestion/  Python Bronze reference script
+  spark_jobs/silver_to_gold/    Gold metrics, including inventory aggregates
+  sql/ddl/01_star_schema.sql    Initial MySQL 8 warehouse schema
+  sql/ddl/README.md             Recommended fact grains and source mappings
 ```
 
 ## 10. Source-of-truth notes

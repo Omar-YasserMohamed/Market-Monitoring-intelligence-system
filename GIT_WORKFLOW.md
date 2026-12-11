@@ -1,19 +1,18 @@
 # ==============================================================================
-# Git Branching Strategy & Workflow Guide (2-Person Team)
+# Git Workflow Guide (Solo Project)
 # Project: Restaurant Chain Monitoring & Analytics Platform
 # ==============================================================================
 
 ## 1. Branch Structure
 - `main`: Production-ready code ONLY. Protected branch. No one pushes directly to main.
-- `feature/<name>`: Dedicated branch for each team member's domain.
+- `feature/<name>`: Working branch for project changes before review and merge.
 
-### Official Team Branches:
-- `feature/lakehouse-etl` -> Person 1 (Omar: Bronze Ingestion, Spark Silver/Gold ETL, Quality Tests)
-- `feature/dwh-bi`        -> Person 2 (PostgreSQL Star Schema, Idempotent Loader, Airflow, BI Dashboards)
+### Current Working Branch
+- `feature/lakehouse-etl` -> Omar (lakehouse, MySQL DWH, loader, views, and BI)
 
 ---
 
-## 2. Daily Workflow for Each Team Member (3 Simple Steps)
+## 2. Project Workflow (3 Simple Steps)
 
 ### Step 1: Switch to your branch before writing code
 ```bash
@@ -29,10 +28,10 @@ git push -u origin feature/lakehouse-etl
 ```
 
 ### Step 3: Merging into `main` (Pull Request)
-1. Go to GitHub in your browser.
+1. Open the repository hosting page.
 2. Click **Compare & pull request**.
-3. Have your teammate review and click **Merge**.
-4. Both members update their local `main`:
+3. Review the diff and merge when it is ready.
+4. Update the local `main`:
 ```bash
 git checkout main
 git pull origin main
